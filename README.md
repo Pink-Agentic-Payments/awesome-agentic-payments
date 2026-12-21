@@ -70,6 +70,7 @@ Products and libraries whose primary purpose is enforcing a budget, allowlist or
 - [PayAgents](https://payagents.io/) — "Payment Orchestration for AI Agents & MCP Servers." Policy-controlled wallet for Bitcoin Lightning (L402) and Base-chain USDC (x402) payments, with per-transaction, per-day and per-30-day spend caps, destination allow/denylists and an audit trail.
 - [PolicyLayer](https://policylayer.com/) — "The system of record for AI agent authority." Acts as a proxy in front of any MCP server, evaluating every tools/call request against a YAML policy file and forwarding, blocking, rate-limiting, or routing it to a human for approval.
 - [SpendNod](https://www.spendnod.com/) — "Open-source authorization gateway for AI agents." MIT-licensed and self-hosted; agents call an `authorize_transaction` tool before every purchase, checked against spending thresholds, vendor blocklists, daily caps and category rules.
+- [x402 Warehouse Trust Gate](https://x402warehouse.com) — "Check before you pay. Find APIs and tools, compare payment details, and get a signed trust verdict before your agent sends funds." Read-only pre-payment check for x402 and MCP endpoints with Allow / Review / Deny verdicts; also offered as a remote MCP server at `https://x402warehouse.com/mcp/catalog` (search_catalog, check_endpoint, verify_attestation). (disclosure: submitted by the operator, Van Born Labs)
 
 ## SDKs, Examples & Tutorials
 
